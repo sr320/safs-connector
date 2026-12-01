@@ -1,6 +1,51 @@
 {
  "posts": [
   {
+   "week": "2026-W49",
+   "date": "2026-11-30",
+   "cycle": 1,
+   "faculty": "lorenz-hauser",
+   "work_id": "W4408060156",
+   "title": "Existing seafood traceability tools are insufficient for enforcing import restrictions",
+   "year": 2025,
+   "venue": "npj Ocean Sustainability",
+   "doi": "10.1038/s44183-025-00103-y",
+   "publication_date": "2025-02-27",
+   "theme": "seafood-food-systems",
+   "headline": "Can the US tell where its seafood was caught? Not reliably",
+   "dek": "A study of trade after US sanctions on Russia finds that current traceability tools struggle to confirm even a basic fact: which country harvested the fish.",
+   "paragraphs": [
+    "When governments restrict seafood imports, whether to apply sanctions or to fight illegal fishing, enforcement depends on knowing where a product came from. A new paper in npj Ocean Sustainability, with contributions from SAFS professor Lorenz Hauser among a team of eleven authors led by Jessica Gephart, asks how well existing seafood traceability tools can answer that question. Traceability means the ability to follow a product back through the supply chain to its source.",
+    "The researchers used the response to US sanctions on Russia as a test case. Drawing on new seafood trade data, they showed how trade can slip past enforcement and quantified the pathways through which Russian-harvested seafood still reaches the US. Seafood is often processed or shipped through other countries before it arrives, which can obscure the original country of harvest.",
+    "The authors conclude that current tools are insufficient for enforcing import restrictions. They also review the present policy landscape for enforcing trade rules and set out priorities for improving seafood traceability. Hauser's research includes using genetics to identify fish populations, a field that is relevant to questions about where seafood originates."
+   ],
+   "why_it_matters": "Sanctions, sustainability commitments and protections against illegal fishing all depend on knowing where seafood was caught. If that information cannot be verified, those policies are hard to enforce, and consumers cannot be confident about what they are buying.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "week": "2026-W49",
+   "date": "2026-11-30",
+   "cycle": 1,
+   "faculty": "amy-van-cise",
+   "work_id": "W7169842438",
+   "title": "Maximizing eDNA detections of rare marine organisms: A case study of a delphinid species",
+   "year": 2026,
+   "venue": "Methods in Ecology and Evolution",
+   "doi": "10.1111/2041-210x.70370",
+   "publication_date": "2026-07-21",
+   "theme": "genetics-genomics",
+   "headline": "How to catch a dolphin's DNA trace in a sea of other signals",
+   "dek": "A study in the California Current tested where to sample, how much water to filter and which genetic tools to use to detect dolphin environmental DNA.",
+   "paragraphs": [
+    "Animals shed traces of DNA into the water around them, and scientists can now filter seawater to find this environmental DNA, or eDNA, as a way to survey marine life without seeing it. But for animals whose DNA is scarce in the water, the signal can be easy to miss. A new study in Methods in Ecology and Evolution, which SAFS faculty member Amy Van Cise contributed to alongside a team of co-authors led by Nastassia Patin, asked how to design eDNA surveys so that rare targets are reliably detected.",
+    "The team focused on the common dolphin, Delphinus delphis, and its two associated subspecies, using heavily replicated water sampling in the California Current Ecosystem. They used a hierarchical Bayesian occupancy model, a statistical approach that separates three steps: whether dolphin DNA is present in the water, whether it gets captured on a filter, and whether lab tests then detect it. This let them test how water depth, the volume of water filtered, the filtration method and the choice of primers (short DNA sequences that target particular groups of organisms) each affected the results.",
+    "Dolphin eDNA was most likely to be found in surface waters, from 0 to 10 meters deep. Filtering larger volumes, more than 4 liters, raised the chance of capturing it, and primers designed for cetaceans detected it more often than general primers designed for all vertebrates. The model indicated dolphin eDNA was present in 90 percent of surface samples, yet because it makes up a tiny fraction of all the DNA in seawater, it could still be missed without careful design at both the sampling and lab stages.",
+    "The authors use these findings to offer specific guidance for designing eDNA studies of dolphins, and say the modeling approach can serve as a framework for eDNA studies of other rare targets."
+   ],
+   "why_it_matters": "eDNA could make monitoring of hard-to-see marine species cheaper and less intrusive, but only if surveys are designed to avoid missing animals that are actually there. Practical guidance like this helps scientists and managers trust what eDNA results tell them.",
+   "model": "claude-opus-5-5"
+  },
+  {
    "week": "2026-W48",
    "date": "2026-11-23",
    "cycle": 1,
