@@ -15,27 +15,11 @@
   "score": 1.0,
   "source": "ror-affiliation"
  },
- "Arctic Research Centre - Arctic Research Centre, Roskilde": {
+ "Agricultural Research Service, Pacific Shellfish Research Unit, United States Department of Agriculture, Newport, Oregon, United States": {
   "matching_type": "SINGLE SEARCH",
-  "openalex_id": "I4210088064",
-  "ror": "002egtp29",
-  "ror_name": "Arctic Research Centre",
-  "score": 1.0,
-  "source": "ror-affiliation"
- },
- "Blue Whale Study Narrawong Victoria Australia": {
-  "matching_type": "SINGLE SEARCH",
-  "openalex_id": "I4405290517",
-  "ror": "02y7nhj98",
-  "ror_name": "Blue Whale Study",
-  "score": 1.0,
-  "source": "ror-affiliation"
- },
- "Canadian Fisheries Research Network, St. Andrews Biological Station, St. Andrews NB E5B 2L9, Canada": {
-  "matching_type": "SINGLE SEARCH",
-  "openalex_id": "I4405289752",
-  "ror": "023ys8f14",
-  "ror_name": "St. Andrews Biological Station",
+  "openalex_id": "I1336096307",
+  "ror": "01na82s61",
+  "ror_name": "United States Department of Agriculture",
   "score": 1.0,
   "source": "ror-affiliation"
  },
@@ -55,30 +39,6 @@
   "score": 1.0,
   "source": "ror-affiliation"
  },
- "Centre for Whale Research (WA) Inc., Fremantle, Western Australia, Australia": {
-  "matching_type": "SINGLE SEARCH",
-  "openalex_id": "I4405288911",
-  "ror": "017evdz63",
-  "ror_name": "Centre for Whale Research",
-  "score": 1.0,
-  "source": "ror-affiliation"
- },
- "Centre for Whale Research (Western Australia) Inc., Fremantle, Western Australia, Australia": {
-  "matching_type": "SINGLE SEARCH",
-  "openalex_id": "I4405288911",
-  "ror": "017evdz63",
-  "ror_name": "Centre for Whale Research",
-  "score": 1.0,
-  "source": "ror-affiliation"
- },
- "Centre for Whale Research Fremantle Western Australia Australia": {
-  "matching_type": "SINGLE SEARCH",
-  "openalex_id": "I4405288911",
-  "ror": "017evdz63",
-  "ror_name": "Centre for Whale Research",
-  "score": 1.0,
-  "source": "ror-affiliation"
- },
  "Channel Islands National Marine Sanctuary, Santa Barbara, CA 93101, USA": {
   "matching_type": "SINGLE SEARCH",
   "openalex_id": "I4405260739",
@@ -87,19 +47,19 @@
   "score": 0.97,
   "source": "ror-affiliation"
  },
- "Conservation and Research Department Assiniboine Park Conservancy Winnipeg Manitoba Canada": {
-  "matching_type": "SINGLE SEARCH",
-  "openalex_id": "I4405289818",
-  "ror": "026a7pm49",
-  "ror_name": "Assiniboine Park Conservancy",
-  "score": 1.0,
-  "source": "ror-affiliation"
- },
  "DJEnvironmental, Harpers Mill, United Kingdom": {
   "matching_type": "SINGLE SEARCH",
   "openalex_id": "I4210164312",
   "ror": "058efm270",
   "ror_name": "The Mill",
+  "score": 1.0,
+  "source": "ror-affiliation"
+ },
+ "Department of Arctic Environment , National Environmental Research Institute": {
+  "matching_type": "SINGLE SEARCH",
+  "openalex_id": "I4210138685",
+  "ror": "04mzgvt54",
+  "ror_name": "Environmental Research Institute",
   "score": 1.0,
   "source": "ror-affiliation"
  },
@@ -116,6 +76,14 @@
   "openalex_id": "I1319689352",
   "ror": "02qa1x782",
   "ror_name": "Fisheries and Oceans Canada",
+  "score": 1.0,
+  "source": "ror-affiliation"
+ },
+ "Department of Natural Resources, Nisqually Indian Tribe, 4820 She-Nah-Hum Drive, Olympia WA 98513, USA": {
+  "matching_type": "SINGLE SEARCH",
+  "openalex_id": "I4210135981",
+  "ror": "03n7hja66",
+  "ror_name": "Louisiana Department of Natural Resources",
   "score": 1.0,
   "source": "ror-affiliation"
  },
@@ -143,19 +111,19 @@
   "score": 1.0,
   "source": "ror-affiliation"
  },
+ "Formerly National Science Foundation, Washington, DC, USA": {
+  "matching_type": "SINGLE SEARCH",
+  "openalex_id": "I1311060795",
+  "ror": "021nxhr62",
+  "ror_name": "U.S. National Science Foundation",
+  "score": 1.0,
+  "source": "ror-affiliation"
+ },
  "High Arctic Institute, Orion, IL, USA": {
   "matching_type": "SINGLE SEARCH",
   "openalex_id": "I4405274428",
   "ror": "01pra7v86",
   "ror_name": "The Arctic Institute Center for Circumpolar Security Studies",
-  "score": 1.0,
-  "source": "ror-affiliation"
- },
- "Hornsby Shire Council Hornsby New South Wales Australia": {
-  "matching_type": "SINGLE SEARCH",
-  "openalex_id": "I4405292075",
-  "ror": "04m8hwe45",
-  "ror_name": "Hornsby Shire Council",
   "score": 1.0,
   "source": "ror-affiliation"
  },
@@ -175,6 +143,14 @@
   "score": 0.96,
   "source": "ror-affiliation"
  },
+ "National Environmental Research Institute": {
+  "matching_type": "SINGLE SEARCH",
+  "openalex_id": "I4210138685",
+  "ror": "04mzgvt54",
+  "ror_name": "Environmental Research Institute",
+  "score": 1.0,
+  "source": "ror-affiliation"
+ },
  "Native Coast Action Network, Santa Ynez, Lompoc, CA, USA": {
   "matching_type": "SINGLE SEARCH",
   "openalex_id": "I4210164579",
@@ -188,14 +164,6 @@
   "openalex_id": "I2801568770",
   "ror": "01k4cfw02",
   "ror_name": "Mater Misericordiae Hospital",
-  "score": 1.0,
-  "source": "ror-affiliation"
- },
- "Pacific Biological Station": {
-  "matching_type": "SINGLE SEARCH",
-  "openalex_id": "I4405292734",
-  "ror": "05bbwpz88",
-  "ror_name": "Pacific Biological Station",
   "score": 1.0,
   "source": "ror-affiliation"
  },
@@ -239,19 +207,11 @@
   "score": 1.0,
   "source": "ror-affiliation"
  },
- "Teton Raptor Center, Jackson Hole, WY, USA": {
+ "Stonebridge breeding Ltd, Gate House, Abbotswood, Evesham, WR11 4NS, UK": {
   "matching_type": "SINGLE SEARCH",
-  "openalex_id": "I4405288831",
-  "ror": "014gxf578",
-  "ror_name": "Teton Raptor Center",
-  "score": 1.0,
-  "source": "ror-affiliation"
- },
- "The Calgary Zoo Foundation Calgary AB Canada": {
-  "matching_type": "SINGLE SEARCH",
-  "openalex_id": "I4405291836",
-  "ror": "04bpc2y50",
-  "ror_name": "Calgary Zoo",
+  "openalex_id": "I4210090439",
+  "ror": "016skwe97",
+  "ror_name": "The Gate",
   "score": 1.0,
   "source": "ror-affiliation"
  },
@@ -260,14 +220,6 @@
   "openalex_id": "I4210110284",
   "ror": "01t03c617",
   "ror_name": "Newark Trust for Education",
-  "score": 1.0,
-  "source": "ror-affiliation"
- },
- "University of Alaska": {
-  "matching_type": "SINGLE SEARCH",
-  "openalex_id": "I2802090665",
-  "ror": "01mtkd993",
-  "ror_name": "University of Alaska System",
   "score": 1.0,
   "source": "ror-affiliation"
  },
