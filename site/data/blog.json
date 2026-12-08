@@ -1,6 +1,51 @@
 {
  "posts": [
   {
+   "week": "2026-W50",
+   "date": "2026-12-07",
+   "cycle": 1,
+   "faculty": "chelsea-wood",
+   "work_id": "W7225194131",
+   "title": "A baseline for aquatic parasite diversity in West African mangroves: host-parasite records, DNA barcodes, and an experimental design for future use",
+   "year": 2026,
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "doi": "10.64898/2026.10.30.762766",
+   "publication_date": "2026-11-03",
+   "theme": "disease-parasites",
+   "headline": "Counting the hidden parasites of Senegal's mangrove fishes",
+   "dek": "A new survey in the Saloum Delta logs 27 parasite species, many never recorded in the region, and sets a baseline for tracking fishing's effects.",
+   "paragraphs": [
+    "Parasites make up a large share of the life in marine ecosystems, but they rarely appear in ecological surveys or food-web models. The gap is especially wide in the Global South. A new preprint, with contributions from SAFS faculty member Chelsea Wood among a team of international co-authors led by Armando J. Cruz-Laufer, set out to fill part of that gap in the mangrove-lined Saloum Delta of Senegal.",
+    "The researchers collected 5,020 macroparasites (parasites large enough to see, such as worms and parasitic crustaceans) from 10 fish species and one crab species. They sampled both inside a Marine Protected Area and in a neighbouring open-access area where fishing is less restricted. They identified 27 parasite species spanning all major parasite groups. Fifteen are new records for Senegal, 11 of those are new for West Africa, and 64% of the host-parasite pairings had never been documented before.",
+    "The team also produced 208 DNA barcodes, short genetic sequences used to identify species. For 31% of the parasite species, these are the first molecular data anywhere in the world. That reference library should make future DNA-based surveys in the region faster and more reliable. Specimens were archived in public, curated collections so others can check and build on the identifications.",
+    "Parasite communities differed significantly between the protected and open-access areas, which the authors say shows that this side-by-side design can be used to monitor how fishing affects parasite diversity. And because many parasites pass between hosts when one animal eats another, the species found pointed to previously unstudied food-web links between fishes and predators such as birds and sharks or rays."
+   ],
+   "why_it_matters": "Parasites can reveal who eats whom and how ecosystems respond to pressures like fishing, but only if someone has measured them first. This study gives West African mangroves that starting point, along with a template for surveying other understudied regions.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "week": "2026-W50",
+   "date": "2026-12-07",
+   "cycle": 1,
+   "faculty": "corey-garza",
+   "work_id": "W7140115332",
+   "title": "The use of an analog sclerometer to estimate strength of hard substrates supporting coastal communities",
+   "year": 2026,
+   "venue": "Estuarine Coastal and Shelf Science",
+   "doi": "10.1016/j.ecss.2026.110200",
+   "publication_date": "2026-08-16",
+   "theme": "ecosystem-ecology",
+   "headline": "A simple handheld tool for gauging the strength of coastal rock",
+   "dek": "A new study tests whether an analog sclerometer can measure how strong the rocks are that support life along the shore.",
+   "paragraphs": [
+    "Many coastal plants and animals live attached to hard surfaces such as rock along the shoreline. How strong that rock is may matter for the communities it supports, but measuring rock strength in the field is not always straightforward.",
+    "A team of researchers, including SAFS faculty member Corey Garza, evaluated an analog sclerometer for this job. A sclerometer is a handheld instrument used to estimate how hard or strong a surface is. The study, led by Alli N. Cramer and published in Estuarine, Coastal and Shelf Science, looked at its use on intertidal substrates, the rock found between high and low tide, including softer mudstone and harder granite.",
+    "The full abstract was not available when this post was written, so we cannot report specific results here. The paper's central question is whether this relatively simple tool can give useful estimates of rock strength for the hard substrates that coastal communities depend on. Garza was one of eight co-authors on the work."
+   ],
+   "why_it_matters": "If a portable, low-tech tool can reliably measure rock strength, it could help researchers and managers better understand the physical foundations of shoreline habitats and how they may change over time.",
+   "model": "claude-opus-5-5"
+  },
+  {
    "week": "2026-W49",
    "date": "2026-11-30",
    "cycle": 1,
