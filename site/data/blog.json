@@ -1,6 +1,52 @@
 {
  "posts": [
   {
+   "week": "2026-W51",
+   "date": "2026-12-14",
+   "cycle": 1,
+   "faculty": "andre-punt",
+   "work_id": "W7225273497",
+   "title": "Estimates of Blue Whale Growth and Reproductive Parameters From Historical Whaling Data",
+   "year": 2026,
+   "venue": "Marine Mammal Science",
+   "doi": "10.1111/mms.70300",
+   "publication_date": "2026-11-03",
+   "theme": "population-ecology",
+   "headline": "Old whaling records reveal how blue whales grow and reproduce",
+   "dek": "Earplugs and ovaries collected during 20th-century whaling help set a baseline for the growth and reproduction of three blue whale populations.",
+   "paragraphs": [
+    "Blue whales were hunted to near extinction during 20th-century whaling. The whaling also left behind a scientific record. Biologists collected earplugs, which build up layers that can be counted to estimate age, and ovarian corpora, scars left in the ovaries that record past ovulations. A new study in Marine Mammal Science, with SAFS professor André Punt among the co-authors, uses these records to estimate basic facts about blue whale growth and reproduction.",
+    "The team, led by Zoe Rand with co-authors including Trevor Branch, Hikari Maeda and Sally Mizroch, compiled earplug age data from 2,037 whales. They used Bayesian statistical models, a way of estimating quantities together with their uncertainty, to relate age to body length for Antarctic, eastern North Pacific and pygmy blue whales. They also modeled how the number of ovarian corpora rises with age in pygmy and eastern North Pacific blue whales.",
+    "The populations differ in size. Females reach an estimated maximum average length of about 21.8 meters for pygmy blue whales, 23.7 meters in the eastern North Pacific, and 26.6 meters for Antarctic blue whales. In each population, males are somewhat shorter than females. The researchers estimated that a new corpus is added about every 2.9 years in pygmy blue whales and every 2.7 years in eastern North Pacific blue whales. Females reach sexual maturity at roughly 9.3 years (pygmy) and 8.6 years (eastern North Pacific).",
+    "Population assessment of this kind is a core part of Punt's research. Estimates of growth and reproduction feed into models that describe how a population is doing and how quickly it might recover."
+   ],
+   "why_it_matters": "These estimates give scientists a historical baseline. Against it, they can check whether blue whale growth and reproduction have changed as the populations recover from whaling and as ocean conditions shift.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "week": "2026-W51",
+   "date": "2026-12-14",
+   "cycle": 1,
+   "faculty": "julian-olden",
+   "work_id": "W7236763803",
+   "title": "Syndromes of multidimensional beta diversity change in invaded metacommunities",
+   "year": 2026,
+   "venue": "NeoBiota",
+   "doi": "10.3897/neobiota.110.171934",
+   "publication_date": "2026-11-19",
+   "theme": "conservation-biodiversity",
+   "headline": "Invasive fish reshape stream communities in ways species counts miss",
+   "dek": "A study of more than a thousand US stream fish communities finds six distinct patterns of change from nonnative species, some reaching streams no invader has entered.",
+   "paragraphs": [
+    "When nonnative fish arrive in a stream, the usual question is whether communities across a region become more alike, a process called homogenization. Most studies answer it by comparing species lists. A new study in NeoBiota, co-authored by SAFS professor Julian Olden with colleagues led by William Annis, argues that this view is too narrow.",
+    "The researchers point out that differences among communities, known as beta diversity, can be measured in three ways: by which species are present (taxonomic), by what roles and traits they have (functional), and by how closely related they are in evolutionary terms (phylogenetic). Each can also be split into total difference, species replacement, and differences in species richness. That makes invasion-driven change a nine-dimensional problem.",
+    "Using 1,023 stream fish communities across the conterminous United States, the team measured how nonnative species changed each community's distinctness relative to all others in all nine dimensions. They kept the 437 communities with a statistically meaningful change in at least one dimension, then grouped them into what they call syndromes: sets of communities whose changes move together across dimensions. They found six syndromes that differed in how much and in which direction communities changed.",
+    "None of the syndromes showed communities becoming more alike in all three ways at once, suggesting that species lists alone cannot capture the effects of invasion. The syndromes reflected both historical biogeography and recent invasions. Strikingly, some included streams with no nonnative species at all: these sites changed in relative distinctness because invaders elsewhere reshaped the broader regional picture around them."
+   ],
+   "why_it_matters": "Managers often judge invasion impacts stream by stream and species by species. This work shows that nonnative species can alter the ecological and evolutionary makeup of whole regions, including places they have never reached, which a single measure would miss.",
+   "model": "claude-opus-5-5"
+  },
+  {
    "week": "2026-W50",
    "date": "2026-12-07",
    "cycle": 1,
