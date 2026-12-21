@@ -1,6 +1,51 @@
 {
  "posts": [
   {
+   "week": "2026-W52",
+   "date": "2026-12-21",
+   "cycle": 1,
+   "faculty": "sarah-converse",
+   "work_id": "W7163017746",
+   "title": "Influence of new residential construction varying in housing density on bird species, human tolerance guilds, and communities",
+   "year": 2026,
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-026-54885-3",
+   "publication_date": "2026-05-31",
+   "theme": "conservation-biodiversity",
+   "headline": "How new suburbs are laid out shapes which birds stay",
+   "dek": "A 12-year Puget Sound study finds lower-intensity conservation developments hold onto more forest-dependent and generalist bird species than dense planned communities.",
+   "paragraphs": [
+    "As cities grow outward, forests and farmland on the urban fringe are turned into housing. But not all development looks the same. Some projects cluster homes densely, while so-called conservation developments build at lower intensity. A new study in Scientific Reports, co-authored by SAFS faculty member Sarah J. Converse with Jack H. DeLap and John M. Marzluff, asked whether that difference matters for birds.",
+    "The team followed birds for 12 years in fast-developing fringe lands of the central Puget Sound region. They grouped species by how they tolerate people: avoiders (native forest birds that shy away from development), adapters (generalists that cope with it), and exploiters (synanthropic species, those that thrive alongside humans). Using occupancy models, statistical tools that estimate where species are present while accounting for birds that go undetected, they compared lower-intensity conservation developments with higher-intensity planned communities.",
+    "As expected, a greater share of the overall bird community, and of avoiders and adapters, occupied the lower-intensity conservation developments. The researchers did not detect an effect of development type on exploiters as a group, and individual exploiter species responded in varied ways.",
+    "The team also tested whether these tolerance groups predict how individual species respond. That worked well for avoiders, where 87% of species matched the group pattern, less well for adapters at 63%, and poorly for exploiters at 44%. In other words, the groupings are most useful for the species most sensitive to development."
+   ],
+   "why_it_matters": "Decisions about how to configure new housing, not just whether to build, can meaningfully affect local bird communities, especially the forest species most sensitive to any development. That gives planners and communities a practical lever for conserving biodiversity as regions grow.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "week": "2026-W52",
+   "date": "2026-12-21",
+   "cycle": 1,
+   "faculty": "jessica-gephart",
+   "work_id": "W7213349468",
+   "title": "A national fish pond dataset for Nigeria generated using automated detection and segmentation",
+   "year": 2026,
+   "venue": "Scientific Data",
+   "doi": "10.1038/s41597-026-08239-3",
+   "publication_date": "2026-09-16",
+   "theme": "aquaculture",
+   "headline": "Mapping nearly a quarter-million fish ponds across Nigeria from space",
+   "dek": "A new open dataset uses satellite imagery and machine learning to outline individual smallholder fish ponds nationwide, filling a gap in what is known about local aquaculture.",
+   "paragraphs": [
+    "As catches from wild fisheries have stopped growing, many countries are turning to aquaculture, or fish farming, to supply nutritious food and livelihoods. National statistics show that aquaculture is expanding, but they say little about where that growth is happening within a country. In particular, the small ponds run by smallholder farmers are poorly mapped, which makes it hard to ask basic questions about the local risks and benefits of investing in fish farming.",
+    "A team of researchers, including SAFS faculty member Jessica Gephart, set out to address this gap in Nigeria, Africa's most populous nation and its third-largest fish producer. The team started with known locations of fish ponds and hand-drew the outlines of 14,021 ponds. They used these examples, together with high-resolution satellite images, to train a computer model to find and outline open-air fish ponds across the entire country. A second step used a statistical classifier to weed out features that the model had mistakenly flagged as ponds.",
+    "The model correctly identified ponds most of the time, with precision and recall both around 86 to 88 percent, although accuracy varied considerably from state to state. In total, the approach identified 246,786 fish ponds throughout Nigeria, published as an openly available national dataset. Because the detection pipeline is open source, the authors suggest it could be adapted to map smallholder aquaculture in other regions where small farms dominate."
+   ],
+   "why_it_matters": "Knowing where small fish farms are is a starting point for monitoring food systems and designing programs that help smallholders improve productivity and reach markets. A repeatable, satellite-based method could make that kind of tracking possible in places where ground surveys are limited.",
+   "model": "claude-opus-5-5"
+  },
+  {
    "week": "2026-W51",
    "date": "2026-12-14",
    "cycle": 1,
