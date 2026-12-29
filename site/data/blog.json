@@ -1,6 +1,52 @@
 {
  "posts": [
   {
+   "week": "2026-W53",
+   "date": "2026-12-28",
+   "cycle": 1,
+   "faculty": "julia-parish",
+   "work_id": "W7164734729",
+   "title": "Diverse sampling programs highlight pulses of Velella velella along the US West Coast",
+   "year": 2026,
+   "venue": "Journal of Plankton Research",
+   "doi": "10.1093/plankt/fbag044",
+   "publication_date": "2026-06-13",
+   "theme": "ecosystem-ecology",
+   "headline": "Why are blue 'by-the-wind sailors' washing ashore more often?",
+   "dek": "A century of records from 10 sources shows unprecedented pulses of Velella along the US West Coast since 2014, with winds playing a key role.",
+   "paragraphs": [
+    "Every so often, West Coast beaches are carpeted with Velella velella, small blue hydrozoans (relatives of jellyfish) known as by-the-wind sailors. They drift on the ocean surface, pushed along by a small sail. These mass strandings delight beachcombers, but oceanographers still do not fully understand what brings them ashore, or why they seem to be turning up more often.",
+    "A large team of researchers, including Julia Parrish of SAFS, set out to piece together the history. They compiled a dataset from 10 different sources spanning roughly 1900 to 2025, covering everything from the planktonic larval stage to the floating adult colonies. The records reveal distinct pulses of Velella and an unprecedented number of strandings and at-sea sightings since 2014.",
+    "The team tested several possible explanations that could all be true at once: larger populations, bigger surface patches, and stronger transport toward the coast. They found that in years when Velella appeared, winds in the central-east Pacific favored movement toward shore. They did not find a clear link with surface fronts (boundaries between water masses) or a consistent connection with El Niño. They also found that phalaropes, small seabirds that feed at the ocean surface, may serve as a sign that Velella are abundant offshore.",
+    "Because the existing data cannot yet separate the competing explanations, the authors close with recommendations for future monitoring to improve long-term tracking of these drifting animals."
+   ],
+   "why_it_matters": "Velella strandings are a visible clue to how changing winds and ocean conditions in the northeast Pacific affect coastal ecosystems. The study also shows how combining many kinds of records, from long-running surveys to beach observations, can reveal patterns no single program could detect.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "week": "2026-W53",
+   "date": "2026-12-28",
+   "cycle": 1,
+   "faculty": "trevor-branch",
+   "work_id": "W7223668383",
+   "title": "A Novel Method for Estimating Cetacean Calf Survival Rate From Stranding Records",
+   "year": 2026,
+   "venue": "Marine Mammal Science",
+   "doi": "10.1111/mms.70299",
+   "publication_date": "2026-10-26",
+   "theme": "population-ecology",
+   "headline": "What stranded whales can reveal about how many blue whale calves survive",
+   "dek": "A new statistical approach uses the share of calves among stranded blue whales to estimate how many calves live through their first year.",
+   "paragraphs": [
+    "Calf survival, the chance that a young animal lives through its first year, is a key number for understanding whether a population can grow. For baleen whales such as blue whales, it is hard to measure because the animals are rarely seen with their calves.",
+    "In a study published in Marine Mammal Science, led by Kristina Randrup with contributions from Trevor Branch and André Punt, the team proposed a different route: stranding records. If calves die at a certain rate, they should make up a predictable share of the whales that wash ashore. The researchers compared the observed ratio of calves to all stranded whales with what an age-structured population model (a model that tracks how many animals are in each age group) would expect, assuming the population's age makeup is stable. They used a Bayesian approach, which combines prior knowledge with the data to produce a range of likely values.",
+    "Applying the method to 50 years of blue whale strandings with confident species identification, 40 calves and 144 older whales, they estimated a calf survival rate of about 0.65 per year, with a likely range of roughly 0.57 to 0.74. That is similar to estimates for other baleen whales. Simulations showed the method is unbiased and that this dataset is large enough for a precise estimate.",
+    "The results depend on how many calves turn up in the records. In more recent years, more calves were observed among strandings, which points to lower survival, while periods with fewer calf strandings suggest higher survival."
+   ],
+   "why_it_matters": "Stranding records already exist for many marine mammals, so this method offers a practical way to estimate a hard-to-measure vital rate that informs assessments of population recovery and conservation.",
+   "model": "claude-opus-5-5"
+  },
+  {
    "week": "2026-W52",
    "date": "2026-12-21",
    "cycle": 1,
