@@ -1,7 +1,7 @@
 {
  "adam-summers": {
   "profile": {
-   "n_anchor": 159,
+   "n_anchor": 168,
    "first_anchor_year": 2004,
    "top_subfields": [
     "Nature and Landscape Conservation",
@@ -11,7 +11,7 @@
     "Aerospace Engineering",
     "Mechanics of Materials",
     "Ecology",
-    "Oceanography"
+    "Biomedical Engineering"
    ]
   },
   "works": {
@@ -34,16 +34,6 @@
     "topic_fit": 0.0,
     "subfield_share": 0.0,
     "note": "NMSU beef cattle reproduction, different person."
-   },
-   "W4407208370": {
-    "status": "drop",
-    "reasons": [
-     "off_topic"
-    ],
-    "method": "claude:claude-opus-5-5",
-    "topic_fit": 0.0,
-    "subfield_share": 0.006,
-    "note": "Energy systems cybersecurity, matches Sandia namesake."
    },
    "W4403126006": {
     "status": "drop",
@@ -162,7 +152,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.082
+    "subfield_share": 0.083
    },
    "W2781051257": {
     "status": "keep",
@@ -221,7 +211,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.214
+    "subfield_share": 0.202
    },
    "W4256697225": {
     "status": "keep",
@@ -260,7 +250,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.094
+    "subfield_share": 0.089
    },
    "W85176408": {
     "status": "keep",
@@ -301,16 +291,6 @@
     "topic_fit": 0.0,
     "subfield_share": 0.0,
     "note": "Natural History column by Adam P. Summers."
-   },
-   "W2011884913": {
-    "status": "drop",
-    "reasons": [
-     "off_topic"
-    ],
-    "method": "claude:claude-opus-5-5",
-    "topic_fit": 0.0,
-    "subfield_share": 0.0,
-    "note": "Byline is Anne Summers at Toronto on prenatal screening, an unrelated discipline and a different person."
    },
    "W2471641456": {
     "status": "drop",
@@ -369,15 +349,15 @@
  },
  "andre-punt": {
   "profile": {
-   "n_anchor": 420,
+   "n_anchor": 424,
    "first_anchor_year": 1993,
    "top_subfields": [
     "Aquatic Science",
     "Ecology",
     "Ecology, Evolution, Behavior and Systematics",
     "Nature and Landscape Conservation",
-    "Management, Monitoring, Policy and Law",
     "Oceanography",
+    "Management, Monitoring, Policy and Law",
     "Genetics",
     "Statistics and Probability"
    ]
@@ -430,7 +410,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.795
+    "subfield_share": 0.788
    },
    "W2563562604": {
     "status": "drop",
@@ -458,7 +438,7 @@
     ],
     "method": "claude:claude-opus-5-5",
     "topic_fit": 0.67,
-    "subfield_share": 0.01,
+    "subfield_share": 0.014,
     "note": "1968 limpet ecology predates his career; a different Punt."
    },
    "W2000932237": {
@@ -468,7 +448,7 @@
     ],
     "method": "claude:claude-opus-5-5",
     "topic_fit": 0.67,
-    "subfield_share": 0.114,
+    "subfield_share": 0.118,
     "note": "1946 fish physiology at Utrecht is impossible timing."
    },
    "W2039418156": {
@@ -478,7 +458,7 @@
     ],
     "method": "claude:claude-opus-5-5",
     "topic_fit": 0.67,
-    "subfield_share": 0.114,
+    "subfield_share": 0.118,
     "note": "A 1946 Utrecht fish physiology paper predates André Punt's career by decades, so it is by a different A. Punt."
    }
   }
@@ -567,7 +547,7 @@
     "method": "human",
     "topic_fit": 0.0,
     "subfield_share": 0.0,
-    "note": "Pitcher plant moth entomology at Western Kentucky University is outside his coastal ecology focus, but a 2016 undergraduate or early-career ecology paper is possible, so it cannot be ruled out."
+    "note": "Pitcher plant moth entomology at Western Kentucky University in 2016 does not fit the coastal ecologist's training trajectory (then in grad work on salt marshes/living shorelines in North Carolina)."
    },
    "W4397572322": {
     "status": "drop",
@@ -639,7 +619,7 @@
  },
  "chelsea-wood": {
   "profile": {
-   "n_anchor": 81,
+   "n_anchor": 80,
    "first_anchor_year": 2017,
    "top_subfields": [
     "Parasitology",
@@ -649,7 +629,7 @@
     "Ecology",
     "Information Systems",
     "Animal Science and Zoology",
-    "Insect Science"
+    "History and Philosophy of Science"
    ]
   },
   "works": {
@@ -711,7 +691,7 @@
     "method": "human",
     "topic_fit": 0.0,
     "subfield_share": 0.0,
-    "note": "Conference abstract compilation for undergraduate microbiology educators; Chelsea L. Wood matches her name, but there is no affiliation and the topic does not clearly fit, so attribution is ambiguous."
+    "note": "The byline matches Chelsea L. Wood, but this is a conference abstract compilation for undergraduate microbiology educators with no affiliation listed, so authorship can't be confirmed."
    },
    "W2183450751": {
     "status": "keep",
@@ -739,7 +719,7 @@
  },
  "chris-anderson": {
   "profile": {
-   "n_anchor": 46,
+   "n_anchor": 45,
    "first_anchor_year": 2012,
    "top_subfields": [
     "Aquatic Science",
@@ -760,7 +740,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.543
+    "subfield_share": 0.556
    },
    "W2950109875": {
     "status": "drop",
@@ -1477,7 +1457,7 @@
     "method": "human",
     "topic_fit": 0.0,
     "subfield_share": 0.0,
-    "note": "Corey Garza was a marine ecologist at CSU Monterey Bay around 2009 and could plausibly have contributed to a salmon-climate abstract, but salmon stock collapse is outside his documented spatial invertebrate and kelp work, and there is no affiliation to confirm it."
+    "note": "The Monterey-area timing is plausible, but salmon stock collapse is outside his spatial invertebrate focus and may be John Carlos Garza's work."
    },
    "W2068005633": {
     "status": "keep",
@@ -1503,7 +1483,7 @@
  },
  "daniel-schindler": {
   "profile": {
-   "n_anchor": 200,
+   "n_anchor": 204,
    "first_anchor_year": 1997,
    "top_subfields": [
     "Nature and Landscape Conservation",
@@ -1640,7 +1620,7 @@
  },
  "graham-young": {
   "profile": {
-   "n_anchor": 41,
+   "n_anchor": 42,
    "first_anchor_year": 2005,
    "top_subfields": [
     "Physiology",
@@ -1661,7 +1641,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.683
+    "subfield_share": 0.667
    },
    "W2069686768": {
     "status": "keep",
@@ -1681,7 +1661,7 @@
     "method": "human",
     "topic_fit": 0.33,
     "subfield_share": 0.024,
-    "note": "This 1989 fish study compares freshwater- and saltwater-acclimated striped bass, which fits his early-career fish physiology and osmoregulation work, though the toxicology angle leaves some doubt."
+    "note": "In 1989 he was likely doing a PhD in fish endocrinology (salmon/eel), and a freshwater-vs-saltwater striped bass microsomal toxicology paper fits osmoregulation and contaminants loosely, but there is no affiliation to confirm it."
    },
    "W2005244938": {
     "status": "keep",
@@ -1690,7 +1670,7 @@
     ],
     "method": "claude:claude-opus-5-5",
     "topic_fit": 0.33,
-    "subfield_share": 0.683,
+    "subfield_share": 0.667,
     "note": "Coho interrenal and thyroxine work at Berkeley matches his stress and smolt research."
    },
    "W2105978318": {
@@ -1710,19 +1690,8 @@
     ],
     "method": "claude:claude-opus-5-5",
     "topic_fit": 0.67,
-    "subfield_share": 0.683,
+    "subfield_share": 0.667,
     "note": "Salmon thyroxine surge during smoltification fits his parr-smolt interests."
-   },
-   "W2017073527": {
-    "status": "keep",
-    "reasons": [
-     "off_topic",
-     "pre_career"
-    ],
-    "method": "claude:claude-opus-5-5",
-    "topic_fit": 0.0,
-    "subfield_share": 0.0,
-    "note": "Obituary of a Japanese reproductive biologist, consistent with his NIBB connections."
    },
    "W1977852646": {
     "status": "keep",
@@ -1731,7 +1700,7 @@
     ],
     "method": "claude:claude-opus-5-5",
     "topic_fit": 0.67,
-    "subfield_share": 0.683,
+    "subfield_share": 0.667,
     "note": "Salmon oocyte maturation at NIBB matches his reproductive endocrinology arc."
    },
    "W2770890666": {
@@ -1741,7 +1710,7 @@
     ],
     "method": "claude:claude-opus-5-5",
     "topic_fit": 0.67,
-    "subfield_share": 0.683,
+    "subfield_share": 0.667,
     "note": "Salmon ovarian steroidogenesis at NIBB fits his core research."
    }
   }
@@ -1849,7 +1818,7 @@
     "method": "human",
     "topic_fit": 0.0,
     "subfield_share": 0.0,
-    "note": "The name is very rare, and pre-PhD chemistry research fits plausible early training before her aquatic biogeochemistry career."
+    "note": "Very rare name; crystallography datasets likely from her early undergraduate chemistry training."
    },
    "W4397330552": {
     "status": "drop",
@@ -1859,7 +1828,7 @@
     "method": "human",
     "topic_fit": 0.0,
     "subfield_share": 0.0,
-    "note": "The name is very rare, and pre-PhD chemistry research fits plausible early training before her aquatic biogeochemistry career."
+    "note": "Very rare name; crystallography datasets likely from her early undergraduate chemistry training."
    },
    "W4397336023": {
     "status": "drop",
@@ -1869,7 +1838,7 @@
     "method": "human",
     "topic_fit": 0.0,
     "subfield_share": 0.0,
-    "note": "The name is very rare, and pre-PhD chemistry research fits plausible early training before her aquatic biogeochemistry career."
+    "note": "Very rare name; crystallography datasets likely from her early undergraduate chemistry training."
    },
    "W4397442013": {
     "status": "drop",
@@ -1879,7 +1848,7 @@
     "method": "human",
     "topic_fit": 0.0,
     "subfield_share": 0.0,
-    "note": "The name is very rare, and pre-PhD chemistry research fits plausible early training before her aquatic biogeochemistry career."
+    "note": "Very rare name; crystallography datasets likely from her early undergraduate chemistry training."
    },
    "W4397509855": {
     "status": "drop",
@@ -1889,7 +1858,7 @@
     "method": "human",
     "topic_fit": 0.0,
     "subfield_share": 0.0,
-    "note": "The name is very rare, and pre-PhD chemistry research fits plausible early training before her aquatic biogeochemistry career."
+    "note": "Very rare name; crystallography datasets likely from her early undergraduate chemistry training."
    },
    "W4397264184": {
     "status": "drop",
@@ -1899,20 +1868,20 @@
     "method": "human",
     "topic_fit": 0.0,
     "subfield_share": 0.0,
-    "note": "The name is very rare, and pre-PhD chemistry research fits plausible early training before her aquatic biogeochemistry career."
+    "note": "Very rare name; crystallography datasets likely from her early undergraduate chemistry training."
    }
   }
  },
  "jacqueline-padilla-gamino": {
   "profile": {
-   "n_anchor": 57,
+   "n_anchor": 56,
    "first_anchor_year": 2016,
    "top_subfields": [
     "Ecology",
     "Aquatic Science",
     "Oceanography",
-    "Global and Planetary Change",
     "Pollution",
+    "Global and Planetary Change",
     "Health, Toxicology and Mutagenesis",
     "Molecular Biology",
     "Environmental Chemistry"
@@ -1943,7 +1912,7 @@
  },
  "jessica-gephart": {
   "profile": {
-   "n_anchor": 41,
+   "n_anchor": 42,
    "first_anchor_year": 2024,
    "top_subfields": [
     "Food Science",
@@ -1953,7 +1922,7 @@
     "General Agricultural and Biological Sciences",
     "Global and Planetary Change",
     "Computer Vision and Pattern Recognition",
-    "Public Health, Environmental and Occupational Health"
+    "Management, Monitoring, Policy and Law"
    ]
   },
   "works": {
@@ -1964,7 +1933,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.073
+    "subfield_share": 0.071
    },
    "W7131674720": {
     "status": "drop",
@@ -1973,7 +1942,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.073
+    "subfield_share": 0.071
    },
    "W4416507857": {
     "status": "drop",
@@ -1982,7 +1951,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.268
+    "subfield_share": 0.262
    },
    "W4407731062": {
     "status": "drop",
@@ -1991,7 +1960,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.073
+    "subfield_share": 0.071
    },
    "W4315647233": {
     "status": "keep",
@@ -2010,7 +1979,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 0.67,
-    "subfield_share": 0.122
+    "subfield_share": 0.119
    },
    "W3203862745": {
     "status": "drop",
@@ -2019,7 +1988,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.122
+    "subfield_share": 0.119
    },
    "W2471361093": {
     "status": "keep",
@@ -2038,7 +2007,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.122
+    "subfield_share": 0.119
    },
    "W2324912790": {
     "status": "keep",
@@ -2076,7 +2045,7 @@
  },
  "john-horne": {
   "profile": {
-   "n_anchor": 117,
+   "n_anchor": 121,
    "first_anchor_year": 2000,
    "top_subfields": [
     "Aquatic Science",
@@ -2214,16 +2183,6 @@
     "note": "Albacete urology paper."
    },
    "W2094882642": {
-    "status": "drop",
-    "reasons": [
-     "off_topic"
-    ],
-    "method": "claude:claude-opus-5-5",
-    "topic_fit": 0.0,
-    "subfield_share": 0.0,
-    "note": "Albacete urology paper."
-   },
-   "W4254083065": {
     "status": "drop",
     "reasons": [
      "off_topic"
@@ -2430,9 +2389,9 @@
     "Ecology",
     "Aquatic Science",
     "Management, Monitoring, Policy and Law",
-    "Ecology, Evolution, Behavior and Systematics",
     "Information Systems",
     "Control and Systems Engineering",
+    "Ecology, Evolution, Behavior and Systematics",
     "Library and Information Sciences",
     "Pollution"
    ]
@@ -2446,13 +2405,13 @@
     "method": "human",
     "topic_fit": 0.0,
     "subfield_share": 0.0,
-    "note": "Generic 'Introduction' in BAMS with no byline info; possibly a State of the Climate section related to marine heatwaves/seabirds, but cannot verify."
+    "note": "A generic 'Introduction' in BAMS with no byline info; it could be a heatwave-related section introduction, but this cannot be verified."
    }
   }
  },
  "julian-olden": {
   "profile": {
-   "n_anchor": 413,
+   "n_anchor": 424,
    "first_anchor_year": 2006,
    "top_subfields": [
     "Nature and Landscape Conservation",
@@ -2473,7 +2432,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.162
+    "subfield_share": 0.165
    },
    "W2962880589": {
     "status": "drop",
@@ -2482,7 +2441,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.567
+    "subfield_share": 0.559
    },
    "W4394279282": {
     "status": "drop",
@@ -2492,7 +2451,7 @@
     "method": "human",
     "topic_fit": 0.0,
     "subfield_share": 0.0,
-    "note": "Unlabeled Figshare test dataset with no affiliation or topic info; cannot attribute confidently."
+    "note": "Opaque Figshare dataset with no affiliation or topic; cannot confirm authorship."
    },
    "W4394512280": {
     "status": "drop",
@@ -2502,7 +2461,7 @@
     "method": "human",
     "topic_fit": 0.0,
     "subfield_share": 0.0,
-    "note": "Duplicate unlabeled Figshare test dataset with no affiliation or topic info."
+    "note": "Duplicate opaque Figshare dataset with no affiliation or topic information."
    },
    "W4248803165": {
     "status": "drop",
@@ -2511,7 +2470,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.567
+    "subfield_share": 0.559
    },
    "W2921592776": {
     "status": "keep",
@@ -2547,15 +2506,15 @@
  },
  "kenneth-sebens": {
   "profile": {
-   "n_anchor": 28,
+   "n_anchor": 30,
    "first_anchor_year": 1976,
    "top_subfields": [
     "Oceanography",
     "Aquatic Science",
     "Ecology",
+    "Ecology, Evolution, Behavior and Systematics",
     "Computer Vision and Pattern Recognition",
     "Earth-Surface Processes",
-    "Ecology, Evolution, Behavior and Systematics",
     "Animal Science and Zoology",
     "History"
    ]
@@ -2570,9 +2529,9 @@
     "Genetics",
     "Immunology",
     "Nature and Landscape Conservation",
+    "Aquatic Science",
     "Ecology, Evolution, Behavior and Systematics",
     "Oceanography",
-    "Aquatic Science",
     "Molecular Biology",
     "Plant Science"
    ]
@@ -2585,7 +2544,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.616
+    "subfield_share": 0.603
    },
    "W2991801328": {
     "status": "drop",
@@ -2594,14 +2553,14 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.616
+    "subfield_share": 0.603
    }
   }
  },
  "kristin-laidre": {
   "profile": {
-   "n_anchor": 168,
-   "first_anchor_year": 2002,
+   "n_anchor": 169,
+   "first_anchor_year": 2001,
    "top_subfields": [
     "Ecology",
     "Atmospheric Science",
@@ -2621,7 +2580,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.786
+    "subfield_share": 0.787
    },
    "W2901580719": {
     "status": "keep",
@@ -2632,6 +2591,16 @@
     "topic_fit": 0.0,
     "subfield_share": 0.0,
     "note": "UW GIS symposium fits her stated GIS interest and UW affiliation."
+   },
+   "W4238079773": {
+    "status": "suspect",
+    "reasons": [
+     "off_topic"
+    ],
+    "method": "claude:claude-opus-5-5",
+    "topic_fit": 0.0,
+    "subfield_share": 0.0,
+    "note": "Generic 'Contributors' front-matter entry in an Elsevier book; she could plausibly have contributed a chapter (e.g., a marine mammal encyclopedia), but there is no byline to confirm."
    },
    "W2895452701": {
     "status": "keep",
@@ -2651,13 +2620,13 @@
     "method": "human",
     "topic_fit": 0.0,
     "subfield_share": 0.0,
-    "note": "A 2014 Nature news/correspondence item on UK recruitment has no affiliation and doesn't match her Arctic marine mammal work, but a short Nature piece by her can't be ruled out."
+    "note": "A Nature 'UK recruitment drive' item is an odd fit for her research, yet the name is rare and it may be a misattributed correspondence or news piece, so the evidence is ambiguous."
    }
   }
  },
  "lorenz-hauser": {
   "profile": {
-   "n_anchor": 92,
+   "n_anchor": 95,
    "first_anchor_year": 2002,
    "top_subfields": [
     "Genetics",
@@ -2678,7 +2647,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.717
+    "subfield_share": 0.105
    },
    "W4234853691": {
     "status": "drop",
@@ -2687,13 +2656,13 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.717
+    "subfield_share": 0.726
    }
   }
  },
  "luke-tornabene": {
   "profile": {
-   "n_anchor": 69,
+   "n_anchor": 70,
    "first_anchor_year": 2017,
    "top_subfields": [
     "Aquatic Science",
@@ -2714,7 +2683,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.58
+    "subfield_share": 0.586
    },
    "W2600341441": {
     "status": "drop",
@@ -2723,7 +2692,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.58
+    "subfield_share": 0.586
    }
   }
  },
@@ -2852,7 +2821,7 @@
  },
  "ray-hilborn": {
   "profile": {
-   "n_anchor": 291,
+   "n_anchor": 294,
    "first_anchor_year": 1988,
    "top_subfields": [
     "Aquatic Science",
@@ -2862,7 +2831,7 @@
     "Oceanography",
     "Genetics",
     "Ecology, Evolution, Behavior and Systematics",
-    "Applied Mathematics"
+    "Nutrition and Dietetics"
    ]
   },
   "works": {
@@ -2882,7 +2851,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.615
+    "subfield_share": 0.612
    },
    "W2066274687": {
     "status": "drop",
@@ -2891,7 +2860,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.615
+    "subfield_share": 0.612
    },
    "W2908830420": {
     "status": "drop",
@@ -2900,7 +2869,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 0.33,
-    "subfield_share": 0.615
+    "subfield_share": 0.612
    },
    "W2803621824": {
     "status": "drop",
@@ -2909,7 +2878,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.615
+    "subfield_share": 0.612
    },
    "W4394068972": {
     "status": "keep",
@@ -2958,7 +2927,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.014
+    "subfield_share": 0.003
    },
    "W4233727081": {
     "status": "drop",
@@ -2967,7 +2936,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.615
+    "subfield_share": 0.612
    },
    "W2327201691": {
     "status": "keep",
@@ -3006,7 +2975,7 @@
     ],
     "method": "claude:claude-opus-5-5",
     "topic_fit": 0.67,
-    "subfield_share": 0.014,
+    "subfield_share": 0.01,
     "note": "IIASA resource management modeling matches his early career."
    },
    "W1974104519": {
@@ -3035,7 +3004,7 @@
  },
  "sarah-converse": {
   "profile": {
-   "n_anchor": 74,
+   "n_anchor": 76,
    "first_anchor_year": 2017,
    "top_subfields": [
     "Ecology",
@@ -3056,7 +3025,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.608
+    "subfield_share": 0.605
    },
    "W3043235468": {
     "status": "keep",
@@ -3085,7 +3054,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 0.67,
-    "subfield_share": 0.081
+    "subfield_share": 0.079
    },
    "W2128503958": {
     "status": "keep",
@@ -3094,7 +3063,7 @@
     ],
     "method": "claude:claude-opus-5-5",
     "topic_fit": 0.33,
-    "subfield_share": 0.081,
+    "subfield_share": 0.079,
     "note": "Early-career herpetology work at Nebraska consistent with her training and reptile research."
    },
    "W2178153171": {
@@ -3104,7 +3073,7 @@
     ],
     "method": "claude:claude-opus-5-5",
     "topic_fit": 0.67,
-    "subfield_share": 0.081,
+    "subfield_share": 0.079,
     "note": "Same Nebraska box turtle project from her early training; exact full name match."
    }
   }
@@ -3115,13 +3084,13 @@
  },
  "steven-roberts": {
   "profile": {
-   "n_anchor": 145,
+   "n_anchor": 134,
    "first_anchor_year": 2007,
    "top_subfields": [
     "Oceanography",
     "Molecular Biology",
-    "Aquatic Science",
     "Ecology",
+    "Aquatic Science",
     "Immunology",
     "Genetics",
     "Physiology",
@@ -3146,17 +3115,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.062
-   },
-   "W4386397641": {
-    "status": "drop",
-    "reasons": [
-     "off_topic"
-    ],
-    "method": "claude:claude-opus-5-5",
-    "topic_fit": 0.0,
-    "subfield_share": 0.0,
-    "note": "Numerical analysis at LLNL, different person."
+    "subfield_share": 0.067
    },
    "W4362666224": {
     "status": "drop",
@@ -3165,7 +3124,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.124
+    "subfield_share": 0.134
    },
    "W2748333261": {
     "status": "drop",
@@ -3174,7 +3133,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.062
+    "subfield_share": 0.067
    },
    "W4394246925": {
     "status": "keep",
@@ -3184,7 +3143,7 @@
     "method": "human",
     "topic_fit": 0.0,
     "subfield_share": 0.0,
-    "note": "Figshare dataset with no affiliation or subject info; Roberts lab uses Figshare often but the title gives no topical evidence."
+    "note": "A 2015 Figshare dataset with no affiliation and a vague title; Roberts does post lab data on Figshare, but nothing here ties it to him."
    },
    "W4394474887": {
     "status": "keep",
@@ -3383,7 +3342,7 @@
     ],
     "method": "claude:claude-opus-5-5",
     "topic_fit": 0.33,
-    "subfield_share": 0.172,
+    "subfield_share": 0.187,
     "note": "1989 Xenopus developmental biology predates his career."
    },
    "W2320518563": {
@@ -3434,7 +3393,7 @@
  },
  "thomas-quinn": {
   "profile": {
-   "n_anchor": 355,
+   "n_anchor": 359,
    "first_anchor_year": 1980,
    "top_subfields": [
     "Nature and Landscape Conservation",
@@ -3495,7 +3454,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.158
+    "subfield_share": 0.156
    },
    "W4393571661": {
     "status": "drop",
@@ -3514,7 +3473,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.454
+    "subfield_share": 0.46
    },
    "W4229879268": {
     "status": "drop",
@@ -3523,7 +3482,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.158
+    "subfield_share": 0.156
    },
    "W4394502612": {
     "status": "keep",
@@ -3533,7 +3492,7 @@
     "method": "human",
     "topic_fit": 0.0,
     "subfield_share": 0.0,
-    "note": "Figshare appendix of GLM results matches typical ecological journal supplements (e.g., Ecology/ESA) for his salmon papers."
+    "note": "Figshare appendix under the byline 'Quinn, Thomas P.' from 2016 matches the faculty member's ecology publishing pattern, which typically deposits supplements on Figshare; the title and missing institutions give no strong evidence either way."
    },
    "W2263094250": {
     "status": "drop",
@@ -3552,7 +3511,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.115
+    "subfield_share": 0.114
    },
    "W2981349814": {
     "status": "drop",
@@ -3561,7 +3520,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.454
+    "subfield_share": 0.46
    },
    "W2070626152": {
     "status": "drop",
@@ -3583,17 +3542,6 @@
     "subfield_share": 0.0,
     "note": "Local history piece from 1974 predates his career and is unrelated."
    },
-   "W747117080": {
-    "status": "drop",
-    "reasons": [
-     "off_topic",
-     "pre_career"
-    ],
-    "method": "claude:claude-opus-5-5",
-    "topic_fit": 0.0,
-    "subfield_share": 0.0,
-    "note": "Ionospheric physics paper from 1963 has impossible timing and an unrelated subject."
-   },
    "W3153709523": {
     "status": "drop",
     "reasons": [
@@ -3609,7 +3557,7 @@
  },
  "tim-essington": {
   "profile": {
-   "n_anchor": 176,
+   "n_anchor": 180,
    "first_anchor_year": 2005,
    "top_subfields": [
     "Aquatic Science",
@@ -3630,7 +3578,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 0.33,
-    "subfield_share": 0.557
+    "subfield_share": 0.55
    },
    "W4229879268": {
     "status": "drop",
@@ -3639,7 +3587,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.557
+    "subfield_share": 0.55
    },
    "W2787956767": {
     "status": "keep",
@@ -3725,8 +3673,8 @@
  },
  "trevor-branch": {
   "profile": {
-   "n_anchor": 126,
-   "first_anchor_year": 2003,
+   "n_anchor": 127,
+   "first_anchor_year": 2001,
    "top_subfields": [
     "Aquatic Science",
     "Ecology",
@@ -3746,7 +3694,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 0.33,
-    "subfield_share": 0.524
+    "subfield_share": 0.52
    },
    "W2080485054": {
     "status": "drop",
@@ -3755,7 +3703,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.341
+    "subfield_share": 0.346
    },
    "W2067883717": {
     "status": "drop",
@@ -3764,7 +3712,7 @@
     ],
     "method": "heuristic",
     "topic_fit": 1.0,
-    "subfield_share": 0.524
+    "subfield_share": 0.52
    }
   }
  }
